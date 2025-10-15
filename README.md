@@ -26,7 +26,19 @@ CREATE TABLE Books (
     Book_price NUMERIC(8, 2),
     Date_added TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
-
 ```
+##  Usage
+
+1. Open your SQL editor (e.g. **pgAdmin**, **DBeaver**, or **psql**) 
+2. Connect to your database  
+3. Run the attached script `books_table.sql` 
+4. Verify that the table was successfully created using the following command:
+   ```sql
+   \d Books;
+```
+5. Now you can add, edit, or delete records in the Books table
+
+
+
 
 
